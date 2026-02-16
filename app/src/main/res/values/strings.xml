@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name" translatable="false">BA2A</string>
+    <string name="action_settings" translatable="false">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label" translatable="false">First Fragment</string>
+    <string name="second_fragment_label" translatable="false">Second Fragment</string>
+    <string name="next" translatable="false">Next</string>
+    <string name="previous" translatable="false">Previous</string>
+
+    <string name="lorem_ipsum" translatable="false">
+        Hello world
+    </string>
+    <string name="text_view_label">TextView</string>
+    <string name="fab_content_description">Floating Action Button</string>
+    <string name="image_content_description">Main Image</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_password">Password</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="etUsername">Username</string>
+    <string name="etPassword">Password</string>
+
+</resources>
